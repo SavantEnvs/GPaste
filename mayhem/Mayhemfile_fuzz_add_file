@@ -1,0 +1,9 @@
+project: savantenvs/GPaste
+target: fuzz_add_file
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_add_file/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_add_file
+    libfuzzer: true
+    timeout: 10

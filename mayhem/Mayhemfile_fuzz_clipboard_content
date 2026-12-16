@@ -1,0 +1,9 @@
+project: savantenvs/GPaste
+target: fuzz_clipboard_content
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_clipboard_content/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_clipboard_content
+    libfuzzer: true
+    timeout: 10

@@ -1,0 +1,2 @@
+Some text copied from a file
+second line

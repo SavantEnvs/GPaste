@@ -1,0 +1,9 @@
+project: savantenvs/GPaste
+target: fuzz_encrypted_history
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_encrypted_history/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_encrypted_history
+    libfuzzer: true
+    timeout: 10

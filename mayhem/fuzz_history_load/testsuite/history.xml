@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<history version="2.0">
+  <item kind="Text" uuid="18dae274-98a1-4749-87cf-42563efd2895">
+    <value><![CDATA[hello, GPaste <&amp;&gt; "world"
+]]></value>
+  </item>
+  <item kind="Uris" uuid="5e296976-cd0a-4c65-a581-6e286a002b87">
+    <value><![CDATA[file:///tmp/a.txt
+file:///tmp/b%20c.png]]></value>
+  </item>
+  <item kind="Color" uuid="d440f779-d9f5-4511-a1b5-9e896863b80c">
+    <value><![CDATA[rgba(255,128,0,0.5)]]></value>
+  </item>
+  <item kind="Image" uuid="0c95a6d1-5b1b-4cd8-b9e6-9b33f38bde5e" date="1797443936" checksum="439771f55e749b17dbeef4c7f0763426a9d9792259be8c686c4b036730571e74">
+    <value><![CDATA[/tmp/gpaste-fuzz-K0ND03/data/gpaste/images/seed/439771f55e749b17dbeef4c7f0763426a9d9792259be8c686c4b036730571e74.png]]></value>
+  </item>
+</history>
